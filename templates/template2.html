@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shubham Growth Solutions</title>
+<style>
+
+body {
+    margin: 0;
+    padding: 0;
+    background: #f0f4f8;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #333333;
+}
+
+.wrapper {
+    width: 100%;
+    padding: 40px 0;
+}
+
+.container {
+    max-width: 650px;
+    margin: auto;
+    background: #ffffff;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid #e0e0e0;
+}
+
+/* ── HEADER ── */
+.header {
+    background: #0c2340;
+    color: white;
+    text-align: center;
+    padding: 35px 25px;
+}
+
+.header h1 {
+    margin: 0 0 6px 0;
+    font-size: 28px;
+    letter-spacing: 0.5px;
+}
+
+.header h1 span {
+    color: #f5821f;
+}
+
+.header p {
+    margin: 0;
+    color: rgba(255,255,255,0.65);
+    font-size: 14px;
+}
+
+/* ── ORANGE TOP BAR ── */
+.top-bar {
+    background: #f5821f;
+    padding: 10px 25px;
+    text-align: center;
+    font-size: 13px;
+    color: #ffffff;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+}
+
+/* ── CONTENT ── */
+.content {
+    padding: 35px;
+    font-size: 15px;
+    line-height: 1.8;
+    color: #333;
+}
+
+.content p {
+    margin-bottom: 16px;
+}
+
+.highlight {
+    color: #f5821f;
+    font-weight: bold;
+}
+
+.navy {
+    color: #0c2340;
+    font-weight: bold;
+}
+
+/* ── SERVICES BOX ── */
+.services {
+    background: #f7f9fc;
+    border-left: 5px solid #f5821f;
+    padding: 20px 20px 20px 20px;
+    margin: 25px 0;
+    border-radius: 0 8px 8px 0;
+}
+
+.services h3 {
+    margin: 0 0 14px 0;
+    color: #0c2340;
+    font-size: 16px;
+}
+
+.services table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.services td {
+    padding: 5px 0;
+    font-size: 14px;
+    vertical-align: top;
+    width: 50%;
+}
+
+.services td::before {
+    content: "▸ ";
+    color: #f5821f;
+    font-weight: bold;
+}
+
+/* ── CTA BUTTONS ── */
+.cta-row {
+    text-align: center;
+    margin: 30px 0 10px 0;
+}
+
+.btn-email {
+    display: inline-block;
+    text-decoration: none;
+    background: #0c2340;
+    color: #ffffff;
+    padding: 13px 28px;
+    border-radius: 6px;
+    font-weight: bold;
+    font-size: 14px;
+    margin: 6px;
+}
+
+.btn-whatsapp {
+    display: inline-block;
+    text-decoration: none;
+    background: #25D366;
+    color: #ffffff;
+    padding: 13px 28px;
+    border-radius: 6px;
+    font-weight: bold;
+    font-size: 14px;
+    margin: 6px;
+}
+
+/* ── CONTACT ── */
+.contact {
+    background: #0c2340;
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
+
+.contact h3 {
+    margin: 0 0 14px 0;
+    color: #f5821f;
+    font-size: 16px;
+}
+
+.contact p {
+    margin: 7px 0;
+    font-size: 14px;
+    color: rgba(255,255,255,0.85);
+}
+
+/* ── FOOTER ── */
+.footer {
+    text-align: center;
+    padding: 18px;
+    font-size: 12px;
+    color: #999;
+    background: #f7f9fc;
+}
+
+.footer a {
+    color: #999;
+    text-decoration: underline;
+}
+
+/* ── MOBILE ── */
+@media only screen and (max-width: 600px) {
+
+    .wrapper {
+        padding: 0;
+    }
+
+    .container {
+        width: 100% !important;
+        border-radius: 0;
+        border: none;
+    }
+
+    .content {
+        padding: 22px 18px;
+        font-size: 15px;
+    }
+
+    .header h1 {
+        font-size: 22px;
+    }
+
+    .services td {
+        display: block;
+        width: 100%;
+    }
+
+    .btn-email,
+    .btn-whatsapp {
+        display: block;
+        margin: 8px auto;
+        width: 80%;
+        text-align: center;
+    }
+
+}
+
+</style>
+</head>
+<body>
+
+<div class="wrapper">
+<div class="container">
+
+    <!-- HEADER -->
+    <div class="header">
+        <h1>Shubham <span>Growth</span> Solutions</h1>
+        <p>Web &nbsp;·&nbsp; Design &nbsp;·&nbsp; Digital Presence &nbsp;·&nbsp; AI &amp; Automation</p>
+    </div>
+
+    <!-- TOP BAR -->
+    <div class="top-bar">
+        📍 Rajpura, Punjab &nbsp;|&nbsp; Trusted by 100+ Local Businesses
+    </div>
+
+    <!-- CONTENT -->
+    <div class="content">
+
+        <p>Hi there 👋</p>
+
+        <p>
+            I came across <strong class="navy">{{ business_name }}</strong>
+            while researching businesses in <strong class="navy">{{ city }}</strong>,
+            and I noticed something worth sharing with you.
+        </p>
+
+        <p>
+            Businesses in the <strong class="navy">{{ Industry }}</strong> space
+            often face a common challenge —
+            <span class="highlight">{{ problem }}</span>.
+            This silently pushes customers toward competitors who are more visible online.
+        </p>
+
+        <p>
+            At <strong>Shubham Growth Solutions</strong> we fix exactly this —
+            affordable, fast, and built around what your business actually needs.
+        </p>
+
+        <!-- SERVICES -->
+        <div class="services">
+            <h3>What We Can Build for You</h3>
+            <table>
+                <tr>
+                    <td>Business Websites</td>
+                    <td>Brand Logo Design</td>
+                </tr>
+                <tr>
+                    <td>Social Media Templates</td>
+                    <td>Reels &amp; Video Editing</td>
+                </tr>
+                <tr>
+                    <td>Custom AI Workflows</td>
+                    <td>Process Automation</td>
+                </tr>
+                <tr>
+                    <td>Excel &amp; Data Automation</td>
+                    <td>Follow-up Systems</td>
+                </tr>
+                <tr>
+                    <td>WhatsApp Automation</td>
+                    <td>AI Integration</td>
+                </tr>
+            </table>
+        </div>
+
+        <p>
+            We don't sell fixed packages — everything is built around
+            <strong>{{ business_name }}</strong>'s specific needs and goals.
+        </p>
+
+        <p>
+            I'd love to send you a <span class="highlight">free mockup</span>
+            — no cost, no commitment. Just so you can see what's possible.
+        </p>
+
+        <!-- CTA BUTTONS -->
+        <div class="cta-row">
+            <a class="btn-email" href="mailto:shubhamgrowthsolutions@gmail.com">
+                ✉ Reply to This Email
+            </a>
+            <a class="btn-whatsapp" href="https://wa.me/7707908494">
+                💬 Chat on WhatsApp
+            </a>
+        </div>
+
+    </div>
+
+    <!-- CONTACT -->
+    <div class="contact">
+        <h3>Get in Touch</h3>
+        <p>📞 +91 77079 08494</p>
+        <p>📞 +91 98882 99677</p>
+        <p>📞 +91 62845 71049</p>
+        <p>✉ shubhamgrowthsolutions@gmail.com</p>
+    </div>
+
+    <!-- FOOTER -->
+    <div class="footer">
+        © 2026 Shubham Growth Solutions · Rajpura, Punjab
+        &nbsp;|&nbsp;
+        <a href="#">Unsubscribe</a>
+    </div>
+
+</div>
+</div>
+
+</body>
+</html>
